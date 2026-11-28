@@ -264,28 +264,16 @@
    "pos": 2,
    "equipo": "Almuñécar C.F.",
    "yo": false,
-   "pj": 6,
-   "g": 5,
+   "pj": 7,
+   "g": 6,
    "e": 0,
    "p": 1,
-   "gf": 28,
-   "gc": 17,
-   "pts": 15
+   "gf": 34,
+   "gc": 18,
+   "pts": 18
   },
   {
    "pos": 3,
-   "equipo": "Almuñécar 2021 A",
-   "yo": false,
-   "pj": 6,
-   "g": 4,
-   "e": 1,
-   "p": 1,
-   "gf": 18,
-   "gc": 10,
-   "pts": 13
-  },
-  {
-   "pos": 4,
    "equipo": "Motril A",
    "yo": false,
    "pj": 6,
@@ -294,6 +282,18 @@
    "p": 1,
    "gf": 16,
    "gc": 8,
+   "pts": 13
+  },
+  {
+   "pos": 4,
+   "equipo": "Almuñécar 2021 A",
+   "yo": false,
+   "pj": 7,
+   "g": 4,
+   "e": 1,
+   "p": 2,
+   "gf": 18,
+   "gc": 11,
    "pts": 13
   },
   {
@@ -324,16 +324,28 @@
    "pos": 7,
    "equipo": "Puerto de Motril C.F.",
    "yo": false,
-   "pj": 6,
+   "pj": 7,
    "g": 2,
    "e": 2,
-   "p": 2,
-   "gf": 12,
-   "gc": 20,
+   "p": 3,
+   "gf": 13,
+   "gc": 26,
    "pts": 8
   },
   {
    "pos": 8,
+   "equipo": "Atlético Salobreña",
+   "yo": false,
+   "pj": 7,
+   "g": 2,
+   "e": 1,
+   "p": 4,
+   "gf": 18,
+   "gc": 19,
+   "pts": 7
+  },
+  {
+   "pos": 9,
    "equipo": "Origen Valle de Lecrín",
    "yo": false,
    "pj": 6,
@@ -343,18 +355,6 @@
    "gf": 11,
    "gc": 16,
    "pts": 5
-  },
-  {
-   "pos": 9,
-   "equipo": "Atlético Salobreña",
-   "yo": false,
-   "pj": 6,
-   "g": 1,
-   "e": 1,
-   "p": 4,
-   "gf": 17,
-   "gc": 19,
-   "pts": 4
   },
   {
    "pos": 10,
@@ -707,7 +707,21 @@
    "2697461",
    2,
    6
+  ],
+  [
+   7,
+   "24492801",
+   "556118",
+   0,
+   1
+  ],
+  [
+   7,
+   "526518",
+   "38963090",
+   1,
+   6
   ]
  ],
- "actualizado": "2026-11-28T10:57:54Z"
+ "actualizado": "2026-11-28T15:42:18Z"
 }
