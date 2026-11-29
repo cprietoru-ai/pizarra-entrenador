@@ -922,8 +922,9 @@ app.addEventListener("click",async ev=>{const t=ev.target.closest("button");if(!
 });
 
 // ---------- Versión y novedades (la más nueva arriba) ----------
-const VERSION="1.42.1";
+const VERSION="1.42.2";
 const NOVEDADES=[
+  ["1.42.2","29-nov-2026",["Si la web de la federación no responde, la clasificación ya no se queda vacía: se mantiene la última buena."]],
   ["1.42.1","7-nov-2026",["Al volver a la app desde segundo plano se bajan solos los datos nuevos del equipo (resultados, clasificación, plantilla). Antes solo se bajaban al abrirla de cero o al tocar Partidos."]],
   ["1.42","1-nov-2026",["🎥 Vídeos en la ayuda: en el botón ? hay una pestaña nueva, «Vídeos», con uno por sección (crear una jugada, colocar los equipos, Ejercicios, Entrenos y Partidos). Son la app de verdad con un círculo que hace de dedo y frases que explican cada paso. El de la pestaña en la que estás sale el primero.","Cada sección del manual tiene arriba su «🎥 Ver el vídeo».","Necesitan cobertura: no se guardan en el móvil para no ocupar espacio."]],
   ["1.41","1-nov-2026",["📋 Pasar lista en cada entreno, desde el calendario: un toque por jugador (✓ presente, ✗ falta, J justificada) o «Todos presentes» y tocar a los que faltan. Cada jugador lleva su % de asistencia en la plantilla, la convocatoria y su ficha.","No disponibles: en la ficha de cada jugador, 🤕 lesionado, 🟥 sancionado u otro motivo, con fecha de vuelta y nota. Salen avisados en la convocatoria, la alineación y la lista; y al volver la fecha, vuelven a estar disponibles solos.","El generador de sesiones propone el número de jugadores disponibles.","Arreglado: las fichas de la plantilla se veían deformadas desde la 1.36."]],
@@ -1627,8 +1628,9 @@ async function sincronizar({forzar=false,avisar=false}={}){
       if(rc.status===404){c.error="No existe ese equipo";return false}
       const cal=await rc.json();
       fusionarEquipo({club:cal.club,categoria:cal.categoria,escudo:cal.escudo,partidos:cal.partidos});
-      if(Array.isArray(cal.clasificacion)) S.eq.clasificacion=cal.clasificacion;
-      if(Array.isArray(cal.resultados)) S.eq.resultados=cal.resultados;
+      // Una tabla vacía (la federación no respondió) nunca borra la que había
+      if(Array.isArray(cal.clasificacion)&&cal.clasificacion.length) S.eq.clasificacion=cal.clasificacion;
+      if(Array.isArray(cal.resultados)&&cal.resultados.length) S.eq.resultados=cal.resultados;
       if(cal.equipos) S.eq.grupo=cal.equipos;
       if(cal.cod_equipo) S.eq.cod=cal.cod_equipo;
       try{const rj=await fetch(dir+"jugadas.json",{cache:"no-store"});if(rj.ok){const jj=await rj.json();if(jj&&jj.jugadas)S.eq.jugadasClub=jj.jugadas}}catch(e){}

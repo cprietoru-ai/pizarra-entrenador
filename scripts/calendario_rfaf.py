@@ -188,8 +188,8 @@ def equipo(carpeta):
         raise SystemExit(f"{carpeta}: no sale ningún partido (¿cambió la web?)")
     if fallos:
         print(f"{carpeta}: {fallos} jornadas sin leer, se quedan como estaban")
-    tabla, todos = clasificacion(grupo, equipos, yo)
-    if tabla is None:  # si falla algún equipo, se queda lo que había
+    tabla, todos = clasificacion(grupo, equipos, yo) if equipos else (None, None)
+    if not tabla:  # si falla algún equipo o no se leyó ninguna jornada, se queda lo que había
         tabla, todos = viejo.get("clasificacion", []), viejo.get("resultados", [])
     for c, f in viejo.get("equipos", {}).items():
         if c in fichas:

@@ -2,6 +2,9 @@
 
 La versión en uso sale en la cabecera de la app; las novedades, en el botón ? de arriba.
 
+## 1.42.2 · 29-nov-2026
+- Si la web de la federación no responde, la clasificación ya no se queda vacía: se mantiene la última buena.
+
 ## 1.42.1 · 7-nov-2026
 - Al volver a la app desde segundo plano se bajan solos los datos nuevos del equipo (resultados, clasificación, plantilla). Antes solo se bajaban al abrirla de cero o al tocar Partidos.
 
