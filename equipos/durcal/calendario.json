@@ -88,7 +88,7 @@
    "fecha": "2026-12-12",
    "hora": "11:00",
    "campo": "Cájar - CÁJAR POLIDEPORTIVO MUNICIPAL (F11-F7 1)",
-   "resultado": "",
+   "resultado": "2-9",
    "derbi": false,
    "escudo_rival": "equipos/durcal/escudos/48515716.png"
   },
@@ -252,72 +252,72 @@
    "pos": 1,
    "equipo": "C.D. Dúrcal",
    "yo": true,
-   "pj": 7,
-   "g": 6,
+   "pj": 8,
+   "g": 7,
    "e": 1,
    "p": 0,
-   "gf": 33,
-   "gc": 8,
-   "pts": 19
+   "gf": 42,
+   "gc": 10,
+   "pts": 22
   },
   {
    "pos": 2,
    "equipo": "Almuñécar C.F.",
    "yo": false,
-   "pj": 7,
+   "pj": 8,
    "g": 6,
    "e": 0,
-   "p": 1,
-   "gf": 34,
-   "gc": 18,
+   "p": 2,
+   "gf": 35,
+   "gc": 20,
    "pts": 18
   },
   {
    "pos": 3,
    "equipo": "Motril A",
    "yo": false,
-   "pj": 7,
-   "g": 4,
+   "pj": 8,
+   "g": 5,
    "e": 2,
    "p": 1,
-   "gf": 16,
-   "gc": 8,
-   "pts": 14
+   "gf": 21,
+   "gc": 12,
+   "pts": 17
   },
   {
    "pos": 4,
    "equipo": "Almuñécar 2021 A",
    "yo": false,
-   "pj": 7,
-   "g": 4,
+   "pj": 8,
+   "g": 5,
    "e": 1,
    "p": 2,
-   "gf": 18,
-   "gc": 11,
-   "pts": 13
+   "gf": 20,
+   "gc": 12,
+   "pts": 16
   },
   {
    "pos": 5,
    "equipo": "Unión Órgiva-Alpujarra",
    "yo": false,
-   "pj": 7,
+   "pj": 8,
    "g": 4,
-   "e": 1,
+   "e": 2,
    "p": 2,
-   "gf": 26,
-   "gc": 20,
-   "pts": 13
+   "gf": 28,
+   "gc": 22,
+   "pts": 14
   },
   {
    "pos": 6,
    "equipo": "Alborán",
    "yo": false,
-   "pj": 7,
+   "pj": 8,
    "g": 3,
    "e": 2,
-   "p": 2,
-   "gf": 24,
-   "gc": 25,
+   "p": 3,
+   "gf": 28,
+   "gc": 30,
    "pts": 11
   },
   {
@@ -336,13 +336,13 @@
    "pos": 8,
    "equipo": "Atlético Salobreña",
    "yo": false,
-   "pj": 7,
+   "pj": 8,
    "g": 2,
-   "e": 1,
+   "e": 2,
    "p": 4,
-   "gf": 18,
-   "gc": 19,
-   "pts": 7
+   "gf": 20,
+   "gc": 21,
+   "pts": 8
   },
   {
    "pos": 9,
@@ -384,12 +384,12 @@
    "pos": 12,
    "equipo": "Recreativo Cájar 2016",
    "yo": false,
-   "pj": 7,
+   "pj": 8,
    "g": 0,
    "e": 2,
-   "p": 5,
-   "gf": 11,
-   "gc": 27,
+   "p": 6,
+   "gf": 13,
+   "gc": 36,
    "pts": 2
   }
  ],
@@ -752,11 +752,39 @@
   ],
   [
    8,
+   "38963090",
+   "24492801",
+   1,
+   2
+  ],
+  [
+   8,
+   "556118",
+   "561415",
+   2,
+   2
+  ],
+  [
+   8,
+   "48515716",
+   "2697461",
+   2,
+   9
+  ],
+  [
+   8,
+   "44822776",
+   "25517390",
+   5,
+   4
+  ],
+  [
+   8,
    "30341006",
    "526518",
    1,
    1
   ]
  ],
- "actualizado": "2026-12-08T18:42:28Z"
+ "actualizado": "2026-12-12T22:24:16Z"
 }
