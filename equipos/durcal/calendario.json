@@ -358,27 +358,27 @@
   },
   {
    "pos": 10,
-   "equipo": "Costa Tropical",
+   "equipo": "Padul Balompié B",
    "yo": false,
-   "pj": 7,
+   "pj": 8,
    "g": 1,
-   "e": 1,
-   "p": 5,
-   "gf": 13,
-   "gc": 23,
-   "pts": 4
+   "e": 3,
+   "p": 4,
+   "gf": 16,
+   "gc": 28,
+   "pts": 6
   },
   {
    "pos": 11,
-   "equipo": "Padul Balompié B",
+   "equipo": "Costa Tropical",
    "yo": false,
-   "pj": 7,
-   "g": 0,
-   "e": 3,
-   "p": 4,
-   "gf": 12,
-   "gc": 26,
-   "pts": 3
+   "pj": 8,
+   "g": 1,
+   "e": 1,
+   "p": 6,
+   "gf": 15,
+   "gc": 27,
+   "pts": 4
   },
   {
    "pos": 12,
@@ -766,6 +766,13 @@
   ],
   [
    8,
+   "17856317",
+   "28636816",
+   4,
+   2
+  ],
+  [
+   8,
    "48515716",
    "2697461",
    2,
@@ -786,5 +793,5 @@
    1
   ]
  ],
- "actualizado": "2026-12-12T22:24:16Z"
+ "actualizado": "2026-12-13T21:50:57Z"
 }
