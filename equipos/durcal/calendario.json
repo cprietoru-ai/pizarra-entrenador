@@ -288,12 +288,12 @@
    "pos": 4,
    "equipo": "Motril A",
    "yo": false,
-   "pj": 8,
+   "pj": 9,
    "g": 5,
    "e": 2,
-   "p": 1,
+   "p": 2,
    "gf": 21,
-   "gc": 12,
+   "gc": 13,
    "pts": 17
   },
   {
@@ -322,6 +322,18 @@
   },
   {
    "pos": 7,
+   "equipo": "Puerto de Motril C.F.",
+   "yo": false,
+   "pj": 9,
+   "g": 3,
+   "e": 3,
+   "p": 3,
+   "gf": 15,
+   "gc": 27,
+   "pts": 12
+  },
+  {
+   "pos": 8,
    "equipo": "Atlético Salobreña",
    "yo": false,
    "pj": 9,
@@ -330,18 +342,6 @@
    "p": 4,
    "gf": 22,
    "gc": 23,
-   "pts": 9
-  },
-  {
-   "pos": 8,
-   "equipo": "Puerto de Motril C.F.",
-   "yo": false,
-   "pj": 8,
-   "g": 2,
-   "e": 3,
-   "p": 3,
-   "gf": 14,
-   "gc": 27,
    "pts": 9
   },
   {
@@ -826,7 +826,14 @@
    "30341006",
    5,
    2
+  ],
+  [
+   9,
+   "526518",
+   "44822776",
+   1,
+   0
   ]
  ],
- "actualizado": "2026-12-20T15:55:54Z"
+ "actualizado": "2026-12-20T20:49:29Z"
 }
