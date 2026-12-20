@@ -99,7 +99,7 @@
    "fecha": "2026-12-20",
    "hora": "10:15",
    "campo": "Motril - PUNTALÓN CAMPO de FÚTBOL (F11-F7)",
-   "resultado": "",
+   "resultado": "1-2",
    "derbi": false,
    "escudo_rival": "equipos/durcal/escudos/28636816.png"
   },
@@ -252,13 +252,13 @@
    "pos": 1,
    "equipo": "C.D. Dúrcal",
    "yo": true,
-   "pj": 8,
-   "g": 7,
+   "pj": 9,
+   "g": 8,
    "e": 1,
    "p": 0,
-   "gf": 42,
-   "gc": 10,
-   "pts": 22
+   "gf": 44,
+   "gc": 11,
+   "pts": 25
   },
   {
    "pos": 2,
@@ -372,12 +372,12 @@
    "pos": 11,
    "equipo": "Costa Tropical",
    "yo": false,
-   "pj": 8,
+   "pj": 9,
    "g": 1,
    "e": 1,
-   "p": 6,
-   "gf": 15,
-   "gc": 27,
+   "p": 7,
+   "gf": 16,
+   "gc": 29,
    "pts": 4
   },
   {
@@ -794,6 +794,13 @@
   ],
   [
    9,
+   "28636816",
+   "2697461",
+   1,
+   2
+  ],
+  [
+   9,
    "17856317",
    "556118",
    2,
@@ -807,5 +814,5 @@
    2
   ]
  ],
- "actualizado": "2026-12-19T15:41:15Z"
+ "actualizado": "2026-12-20T11:42:26Z"
 }
